@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+body{
+  background-color: black;
+  color:white;
+  display:flex;
+  flex-direction: column;
+  column-gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
